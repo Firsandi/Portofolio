@@ -1,4 +1,3 @@
-// Smooth scroll untuk navigasi dan tombol CTA
 document.querySelectorAll('.main-nav a, .cta-button').forEach(link => {
   link.addEventListener('click', function(e) {
     e.preventDefault();
@@ -9,7 +8,6 @@ document.querySelectorAll('.main-nav a, .cta-button').forEach(link => {
   });
 });
 
-// Hover interaktif untuk project card
 document.querySelectorAll('.project-card').forEach(card => {
   card.addEventListener('mouseenter', () => {
     card.style.transform = 'scale(1.02)';
@@ -19,7 +17,6 @@ document.querySelectorAll('.project-card').forEach(card => {
   });
 });
 
-// Hover underline untuk link sosial
 document.querySelectorAll('.social-links a').forEach(link => {
   link.addEventListener('mouseenter', () => {
     link.style.textDecoration = 'underline';
